@@ -4,7 +4,7 @@
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 Plex,"Segoe UI",Tahoma,sans-serif}body.lock{overflow:hidden}
 header,main{max-width:1320px;margin:auto;padding-inline:clamp(16px,4vw,48px)}
-header{padding-block:clamp(28px,6vw,64px) 24px}h1{font-size:clamp(2.1rem,6vw,3.8rem);line-height:1.25;margin:0 0 8px}header p{max-width:54ch;margin:0 0 24px;color:var(--mut)}
+header{padding-block:clamp(28px,6vw,64px) 24px}h1{font-size:clamp(2.1rem,6vw,3.8rem);line-height:1.25;margin:0 0 8px}.brand{display:flex;align-items:center;gap:clamp(14px,2.5vw,26px);margin-bottom:14px}.brand img{width:clamp(84px,13vw,132px);height:auto;flex:none}.brand h1{margin:0}header p{max-width:54ch;margin:0 0 24px;color:var(--mut)}
 button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
 nav{display:flex;flex-wrap:wrap;gap:8px}nav button{min-height:44px;padding:4px 18px;border:1.5px solid var(--line);background:none;border-radius:6px}nav i{font-style:normal;color:var(--mut);margin-inline-start:4px}nav [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}nav [aria-pressed=true] i{color:#c6d0cc}
 #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,44vw),1fr));gap:14px;padding-bottom:64px}

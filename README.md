@@ -1,4 +1,4 @@
-# مكتبة المجسمات
+# معرض مجسمات
 
 مجسمات ثلاثية الأبعاد للتنزيل: https://abdullah2006adi.github.io/mujassamat/
 

@@ -53,6 +53,29 @@
 | `desert-eagle` | مسدس ديزرت إيجل |
 | `pistol-kimber-1911` | مسدس كيمبر 1911 |
 | `hand-grenade` | قنبلة يدوية |
+| `abandoned-building` | مبنى مهجور |
+| `long-concrete-fence` | سور خرساني طويل |
+| `concrete-fence` | حاجز خرساني |
+| `dirty-concrete-wall` | جدار خرساني متسخ |
+| `retaining-wall` | جدار استنادي |
+| `garden-fence-wall` | سور حديقة إسمنتي |
+| `ruined-rock-fence` | سور حجري متهدم |
+| `wood-box` | صندوق خشبي |
+| `wood-box-2` | صندوق خشبي 2 |
+| `wood-box-3` | صندوق خشبي صغير |
+| `wood-box-set` | مجموعة صناديق خشبية |
+| `coconut-palm` | نخلة |
+| `tree` | شجرة جرداء |
+| `green-tree` | ثلاث أشجار خضراء |
+| `old-tree` | شجرة قديمة |
+| `big-old-tree` | شجرة برتقالية |
+| `realistic-old-tree` | شجرة قديمة جرداء |
+| `dense-tree` | شجرة كبيرة كثيفة |
+| `realistic-trees` | شجرتان واقعيتان |
+| `trees-bush-pack` | مجموعة أشجار وشجيرات |
+| `gray-big-rock` | صخرة رمادية كبيرة |
+| `rocks-pack-1` | حصى ملونة |
+| `rocks-pack-2` | حصى بيضاء |
 
 ## مصادر المجسمات المأخوذة من مصممين آخرين
 
@@ -76,3 +99,26 @@
 | `desert-eagle` | [Desert Eagle](https://sketchfab.com/3d-models/desert-eagle-7be7a6cea4264df79e64b2ff1bc4c34f)، تصميم Hideo_Godzila، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `pistol-kimber-1911` | [Kimber 1911](https://sketchfab.com/3d-models/kimber-1911-12b70050f764456fb4db69a37a96c505)، تصميم m.daneshyab، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `hand-grenade` | [Hand Grenade](https://sketchfab.com/3d-models/hand-grenade-ce85bc811ca244009aeb1dd8eaf3d2e0)، تصميم bradacvojtech، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `abandoned-building` | [Abandoned - Building - Shop - Old - House](https://sketchfab.com/3d-models/abandoned-building-shop-old-house-0ed14367314946b298d9a58db66da040)، تصميم Erroratten، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `long-concrete-fence` | [Long dirty reinforced concrete fence - copy](https://sketchfab.com/3d-models/long-dirty-reinforced-concrete-fence-copy-b4c4862bd1aa4618ac6ef600a21adedf)، تصميم Оrрндп ЯТG، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `concrete-fence` | [Concrete fence](https://sketchfab.com/3d-models/concrete-fence-1ca049b5951542f094ef409f74534ae3)، تصميم BlackMike، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `dirty-concrete-wall` | [Dirty leaking concrete wall](https://sketchfab.com/3d-models/dirty-leaking-concrete-wall-893893fc88104dd8a3bd66333411acd2)، تصميم Оrрндп ЯТG، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `retaining-wall` | [Fence_retaining_wall](https://sketchfab.com/3d-models/fence-retaining-wall-b26ac6fb2f5441e09cc1d66594816bec)، تصميم Mehdi Shahsavan، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `garden-fence-wall` | [Garden cement fence Wall Building](https://sketchfab.com/3d-models/garden-cement-fence-wall-building-19d283b94d664ef4ae3eab99d17cc00a)، تصميم adventurer، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `ruined-rock-fence` | [Ruined rock fence](https://sketchfab.com/3d-models/ruined-rock-fence-75e2716c378e4a68bac3577303671921)، تصميم VladNeko، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `wood-box` | [wood box](https://sketchfab.com/3d-models/wood-box-ed74acd9b510481eb43a7753754d7ac8)، تصميم kakou3991، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `wood-box-2` | [wood box](https://sketchfab.com/3d-models/wood-box-e77ad5f736e24e049ca69341a302b3a2)، تصميم DZs، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `wood-box-3` | [wood box](https://sketchfab.com/3d-models/wood-box-08e19d67db214739856f3f97e486ee79)، تصميم farizbinaziz، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `wood-box-set` | [Wood Box Set](https://sketchfab.com/3d-models/wood-box-set-00063db7e9f54a8699d2fc5938ae619c)، تصميم Neslihan Çakmak، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `coconut-palm` | [Low poly Coconut Palm Tree 3D Model Free](https://sketchfab.com/3d-models/low-poly-coconut-palm-tree-3d-model-free-ee101e6d2f154002aa72d9ae5cf75054)، تصميم iGauravRajput، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `tree` | [Tree](https://sketchfab.com/3d-models/tree-c25e5fc2bfa54d24a165a8a207c0a6d7)، تصميم Epic_Tree_Store، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `green-tree` | [Tree Animate](https://sketchfab.com/3d-models/tree-animate-f0f9eb5e6c104bbb8e1f41c97019e6f2)، تصميم RandyGF، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `old-tree` | [Old Tree](https://sketchfab.com/3d-models/old-tree-5793911821d04f73926ac4ab1d46727a)، تصميم gelmi.com.br، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `big-old-tree` | [Low poly big old tree 3d model free](https://sketchfab.com/3d-models/low-poly-big-old-tree-3d-model-free-0fa336169ce544cd9125cb8103cc228c)، تصميم iGauravRajput، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `realistic-old-tree` | [Realistic Old Tree 3d model free](https://sketchfab.com/3d-models/realistic-old-tree-3d-model-free-4ba3182c52f848d79e9eb1149a4bab25)، تصميم iGauravRajput، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `dense-tree` | [Tree GN](https://sketchfab.com/3d-models/tree-gn-40da979cb23f492583ec89c4196cff4e)، تصميم TechArtBGN، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `realistic-trees` | [More Realistic Trees Free!](https://sketchfab.com/3d-models/more-realistic-trees-free-b5b506fc4f5d4af9b546283bdf0c6a15)، تصميم Nicholas-3D، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `trees-bush-pack` | [Trees and bush Pack LOWPOLY](https://sketchfab.com/3d-models/trees-and-bush-pack-lowpoly-f2a25ee70df440c9ab03d57aba2dc3f2)، تصميم EFX، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `gray-big-rock` | [Gray Big Rock](https://sketchfab.com/3d-models/gray-big-rock-70b586d54a1e46ab9398f25369a39df3)، تصميم 3dhdscan، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `rocks-pack-1` | [Lowpoly Rocks - 1](https://sketchfab.com/3d-models/lowpoly-rocks-1-d9ffac943bb24a609c1082c1aa118d76)، تصميم Loïc Norgeot، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `rocks-pack-2` | [Lowpoly Rocks - 4 - Non Commercial](https://sketchfab.com/3d-models/lowpoly-rocks-4-non-commercial-155cdd55c4f44c00b81e842310123fc9)، تصميم Loïc Norgeot، رخصة [CC-BY-NC-4.0](http://creativecommons.org/licenses/by-nc/4.0/) |

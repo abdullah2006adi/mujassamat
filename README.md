@@ -41,6 +41,7 @@
 | `land-cruiser-200` | لاندكروزر 200 |
 | `hilux-revo` | هايلكس ريفو |
 | `hilux-white` | هايلكس أبيض |
+| `hilux-decorated` | هايلكس بيضاء مزخرفة |
 | `mercedes-g-class` | مرسيدس جي كلاس |
 | `bmw-z4` | بي إم دبليو Z4 |
 | `bugatti-tourbillon` | بوغاتي توربيون |
@@ -89,6 +90,7 @@
 | `swat` | [S.W.A.T. Operator](https://sketchfab.com/3d-models/swat-operator-9e82fabf26194896b5ad4a364d864eab)، تصميم Mateusz Woliński، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `land-cruiser-300` | [2024 Toyota Land Cruiser LC300 VXR 409 TT](https://sketchfab.com/3d-models/2024-toyota-land-cruiser-lc300-vxr-409-tt-0937e2b405964856a1aac96f54861274)، تصميم Ddiaz Design، رخصة [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | `hilux-revo` | [Toyota Hilux Revo Prerunner 2021](https://sketchfab.com/3d-models/toyota-hilux-revo-prerunner-2021-04ae6d8e07e84f55a9e1d7e3261be171)، تصميم Asadawut.Kaewma، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `hilux-decorated` | [Toyota Hilux Revo Prerunner 2021](https://sketchfab.com/3d-models/toyota-hilux-revo-prerunner-2021-04ae6d8e07e84f55a9e1d7e3261be171)، تصميم Asadawut.Kaewma، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `mercedes-g-class` | [Mercedes G-class 2018](https://sketchfab.com/3d-models/mercedes-g-class-2018-d3ae2fdd64d143ecb0b6e92b5be682e6)، تصميم Burak Ozkan، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `bmw-z4` | [2011 BMW Z4 sDrive35is](https://sketchfab.com/3d-models/2011-bmw-z4-sdrive35is-3113f72643e84c75bbe07c14a507a957)، تصميم OUTPISTON، رخصة [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | `bugatti-tourbillon` | [2026 Bugatti Tourbillon](https://sketchfab.com/3d-models/2026-bugatti-tourbillon-4f63f5a74611477989cefd9861b9784a)، تصميم Ddiaz Design، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |

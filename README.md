@@ -23,7 +23,6 @@
 | `fighter-red-shirt` | المقاتل ذو القميص الأحمر (ذراعان ممدودتان) |
 | `fighter-red-shirt-standing` | المقاتل ذو القميص الأحمر (واقف) |
 | `fighter-yellow-shirt` | المقاتل ذو القميص الأصفر (ذراعان ممدودتان) |
-| `fighter-yellow-shirt-standing` | المقاتل ذو القميص الأصفر (واقف) |
 | `fighter-orange-scarf` | المقاتل ذو الشال البرتقالي (ذراعان ممدودتان) |
 | `fighter-orange-scarf-standing` | المقاتل ذو الشال البرتقالي (واقف) |
 | `soldier-grey` | الجندي الرمادي |

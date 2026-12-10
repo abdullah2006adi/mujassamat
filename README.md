@@ -37,7 +37,6 @@
 | `land-cruiser-300` | لاندكروزر 300 |
 | `land-cruiser-200` | لاندكروزر 200 |
 | `hilux-revo` | هايلكس ريفو |
-| `hilux-white` | هايلكس أبيض |
 | `hilux-decorated` | هايلكس بيضاء مزخرفة |
 | `mercedes-g-class` | مرسيدس جي كلاس |
 | `bmw-z4` | بي إم دبليو Z4 |

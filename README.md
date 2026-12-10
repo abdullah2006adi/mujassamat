@@ -25,8 +25,8 @@
 | `fighter-yellow-shirt` | المقاتل ذو القميص الأصفر (ذراعان ممدودتان) |
 | `fighter-orange-scarf` | المقاتل ذو الشال البرتقالي (ذراعان ممدودتان) |
 | `soldier-grey` | الجندي الرمادي |
-| `hilux-single-cab` | هايلكس غمارة واحدة |
-| `hilux-double-cab` | هايلكس غمارتان |
+| `hilux-single-cab` | هايلكس غمارة واحدة متواضع |
+| `hilux-double-cab` | هايلكس غمارتان متواضع |
 | `boy-grey-hoodie` | الولد ذو الحقيبة |
 | `man-red-shemagh` | الرجل ذو الشماغ |
 | `doctor` | الطبيب |
@@ -35,15 +35,15 @@
 | `swat` | جندي القوات الخاصة |
 | `cat-ginger` | القطة البرتقالية |
 | `land-cruiser-300` | لاندكروزر 300 |
-| `land-cruiser-200` | لاندكروزر 200 |
+| `land-cruiser-200` | لاندكروز متواضع |
 | `hilux-revo` | هايلكس ريفو |
 | `hilux-decorated` | هايلكس بيضاء مزخرفة |
 | `mercedes-g-class` | مرسيدس جي كلاس |
 | `bmw-z4` | بي إم دبليو Z4 |
 | `bugatti-tourbillon` | بوغاتي توربيون |
 | `camaro-zl1` | كامارو ZL1 |
-| `sport-car-blue-striped` | سيارة رياضية زرقاء مخططة |
-| `sport-car-blue` | سيارة رياضية زرقاء |
+| `sport-car-blue-striped` | كامارو متواضع |
+| `sport-car-blue` | بوغاتي متواضع |
 | `auburn-speedster-1935` | أوبورن سبيدستر 1935 |
 | `ak-47` | رشاش AK-47 |
 | `m4` | رشاش M4 |
@@ -73,6 +73,52 @@
 | `gray-big-rock` | صخرة رمادية كبيرة |
 | `rocks-pack-1` | حصى ملونة |
 | `rocks-pack-2` | حصى بيضاء |
+| `st-red-barrier` | حاجز بلاستيكي أحمر |
+| `st-concrete-barrier` | حاجز خرساني مخطط |
+| `st-cardboard-box` | كرتونة مفتوحة |
+| `st-metal-barrier1` | حاجز معدني |
+| `st-metal-barrier-damaged1` | حاجز معدني متضرر |
+| `st-metal-barrier2` | حاجز معدني طويل |
+| `st-metal-barrier-damaged2` | حاجز معدني طويل متضرر |
+| `st-cone` | قمع مرور مخطط |
+| `st-warning` | لوحة تحذير |
+| `st-give-way` | لوحة أفضلية المرور |
+| `st-stop` | لوحة قف |
+| `st-no-waiting` | لوحة ممنوع الانتظار |
+| `st-pole-1` | عمود أخضر |
+| `st-pole-2` | عمود أخضر 2 |
+| `st-barrel` | برميل |
+| `st-bin` | سلة مهملات |
+| `st-hydrant` | صنبور إطفاء |
+| `st-trashbag` | كيس قمامة |
+| `st-trashbag2` | كيس قمامة 2 |
+| `st-cup1` | كوب ورقي |
+| `st-cup2` | كوب ورقي مسحوق |
+| `st-bottle` | قارورة |
+| `st-bottle2` | قارورة ملقاة |
+| `st-shard` | شظية زجاج 1 |
+| `st-shard2` | شظية زجاج 2 |
+| `st-shard3` | شظية زجاج 3 |
+| `st-shard4` | شظية زجاج 4 |
+| `st-cube-001` | كرتونة قديمة مغلقة |
+| `br-01` | قمع مرور بقاعدة سوداء |
+| `br-02` | مصد خرساني هرمي |
+| `br-03` | قمع مرور برتقالي |
+| `br-04` | حاجز خرساني رمادي |
+| `br-05` | حاجز خرساني أصفر |
+| `br-06` | سياج شبكي |
+| `br-07` | حاجز خرساني بسياج |
+| `br-08` | عمود مرور مرن |
+| `br-09` | عمود خرساني |
+| `br-10` | عمود خرساني بشريط أصفر |
+| `br-11` | برميل مرور برتقالي |
+| `br-12` | برميل مرور بقاعدة سوداء |
+| `br-13` | حاجز خرساني منخفض رمادي |
+| `br-14` | حاجز خرساني منخفض أصفر |
+| `br-15` | حاجز خرساني منخفض مخطط |
+| `br-16` | حاجز مرور أحمر وأبيض |
+| `br-17` | حاجز مرور أزرق |
+| `traffic-cone-real` | قمع مرور واقعي |
 
 ## مصادر المجسمات المأخوذة من مصممين آخرين
 
@@ -120,3 +166,49 @@
 | `gray-big-rock` | [Gray Big Rock](https://sketchfab.com/3d-models/gray-big-rock-70b586d54a1e46ab9398f25369a39df3)، تصميم 3dhdscan، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `rocks-pack-1` | [Lowpoly Rocks - 1](https://sketchfab.com/3d-models/lowpoly-rocks-1-d9ffac943bb24a609c1082c1aa118d76)، تصميم Loïc Norgeot، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `rocks-pack-2` | [Lowpoly Rocks - 4 - Non Commercial](https://sketchfab.com/3d-models/lowpoly-rocks-4-non-commercial-155cdd55c4f44c00b81e842310123fc9)، تصميم Loïc Norgeot، رخصة [CC-BY-NC-4.0](http://creativecommons.org/licenses/by-nc/4.0/) |
+| `st-red-barrier` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-concrete-barrier` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-cardboard-box` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-metal-barrier1` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-metal-barrier-damaged1` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-metal-barrier2` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-metal-barrier-damaged2` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-cone` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-warning` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-give-way` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-stop` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-no-waiting` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-pole-1` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-pole-2` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-barrel` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-bin` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-hydrant` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-trashbag` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-trashbag2` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-cup1` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-cup2` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-bottle` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-bottle2` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-shard` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-shard2` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-shard3` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-shard4` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `st-cube-001` | [Street Asset Pack](https://sketchfab.com/3d-models/street-asset-pack-f3eb47d02e2e4ab290e66752fa354b48)، تصميم vmatthew، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-01` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-02` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-03` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-04` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-05` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-06` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-07` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-08` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-09` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-10` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-11` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-12` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-13` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-14` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-15` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-16` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `br-17` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `traffic-cone-real` | [Traffic cone (Game ready)](https://sketchfab.com/3d-models/traffic-cone-game-ready-8cdac192abd044988c314eeb6377a3a0)، تصميم PT34، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |

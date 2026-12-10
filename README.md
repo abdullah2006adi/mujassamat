@@ -99,3 +99,4 @@
 | `ramp-industrial` | [Industrial Stunt Ramp - Racing & Drift Game Prop](https://sketchfab.com/3d-models/industrial-stunt-ramp-racing-drift-game-prop-4345a27c1dd2478a97aea5ce6ff56e57)، تصميم PropShop™، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `ramp-spiral` | [Ramp (Lowpoly)](https://sketchfab.com/3d-models/ramp-lowpoly-6dc87ef400cd4f76b384f5572b1ab0e8)، تصميم Vertex، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `ramp-wavy` | [Stunt Ramp](https://sketchfab.com/3d-models/stunt-ramp-21754a44e4a74b53b3ab96a8ed737948)، تصميم PropShop، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `w-heavy-rifle` | [𐩑Heavy𐩑⊹𐩑Rifle𐩑.🅇.⛒.🅇.𐩑Alpha𐩑⧝𐩑Ⅳ᛫𐩑](https://sketchfab.com/3d-models/heavyriflexxalphaiv-de80ac188014445b80ea90c8d4927755)، تصميم -X-ScornGames، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |

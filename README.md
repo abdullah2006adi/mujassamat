@@ -24,7 +24,6 @@
 | `fighter-red-shirt-standing` | المقاتل ذو القميص الأحمر (واقف) |
 | `fighter-yellow-shirt` | المقاتل ذو القميص الأصفر (ذراعان ممدودتان) |
 | `fighter-orange-scarf` | المقاتل ذو الشال البرتقالي (ذراعان ممدودتان) |
-| `fighter-orange-scarf-standing` | المقاتل ذو الشال البرتقالي (واقف) |
 | `soldier-grey` | الجندي الرمادي |
 | `hilux-single-cab` | هايلكس غمارة واحدة |
 | `hilux-double-cab` | هايلكس غمارتان |

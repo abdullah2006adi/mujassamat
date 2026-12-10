@@ -119,6 +119,9 @@
 | `br-16` | حاجز مرور أحمر وأبيض |
 | `br-17` | حاجز مرور أزرق |
 | `traffic-cone-real` | قمع مرور واقعي |
+| `ramp-industrial` | منحدر قفز صناعي |
+| `ramp-spiral` | منحدر حلزوني |
+| `ramp-wavy` | منحدر خشبي متموج |
 
 ## مصادر المجسمات المأخوذة من مصممين آخرين
 
@@ -212,3 +215,6 @@
 | `br-16` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `br-17` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `traffic-cone-real` | [Traffic cone (Game ready)](https://sketchfab.com/3d-models/traffic-cone-game-ready-8cdac192abd044988c314eeb6377a3a0)، تصميم PT34، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `ramp-industrial` | [Industrial Stunt Ramp - Racing & Drift Game Prop](https://sketchfab.com/3d-models/industrial-stunt-ramp-racing-drift-game-prop-4345a27c1dd2478a97aea5ce6ff56e57)، تصميم PropShop™، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `ramp-spiral` | [Ramp (Lowpoly)](https://sketchfab.com/3d-models/ramp-lowpoly-6dc87ef400cd4f76b384f5572b1ab0e8)، تصميم Vertex، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `ramp-wavy` | [Stunt Ramp](https://sketchfab.com/3d-models/stunt-ramp-21754a44e4a74b53b3ab96a8ed737948)، تصميم PropShop، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |

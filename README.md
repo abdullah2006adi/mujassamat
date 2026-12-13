@@ -100,3 +100,7 @@
 | `ramp-spiral` | [Ramp (Lowpoly)](https://sketchfab.com/3d-models/ramp-lowpoly-6dc87ef400cd4f76b384f5572b1ab0e8)، تصميم Vertex، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `ramp-wavy` | [Stunt Ramp](https://sketchfab.com/3d-models/stunt-ramp-21754a44e4a74b53b3ab96a8ed737948)، تصميم PropShop، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `w-heavy-rifle` | [𐩑Heavy𐩑⊹𐩑Rifle𐩑.🅇.⛒.🅇.𐩑Alpha𐩑⧝𐩑Ⅳ᛫𐩑](https://sketchfab.com/3d-models/heavyriflexxalphaiv-de80ac188014445b80ea90c8d4927755)، تصميم -X-ScornGames، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+
+## الحركات
+
+الحركات من [Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html) لـ Quaternius، برخصة CC0، وحُوّلت إلى هيكل Mixamo.

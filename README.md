@@ -130,6 +130,214 @@
 | `ramp-spiral` | منحدر حلزوني |
 | `ramp-wavy` | منحدر خشبي متموج |
 | `w-heavy-rifle` | رشاش ثقيل ألفا |
+| `trio-chainmail-warrior` | محارب بدرع الزرد |
+| `trio-arab-vest` | رجل عربي بثوب وصدرية |
+| `trio-veiled-man` | رجل ملثّم بعباءة |
+| `trio-orange-shirt` | شاب بقميص رياضي برتقالي |
+| `trio-byzantine-knight` | فارس بيزنطي على حصان |
+| `trio-elephant-rider` | محارب على فيل |
+| `trio-scooter` | شاب على سكوتر كهربائي |
+| `hk-057` | رجل عربي بثوب وغترة |
+| `hk-058` | الأمين |
+| `hk-059` | الحكيم |
+| `hk-060` | الخبّاز |
+| `hk-061` | السقّاء |
+| `hk-062` | الشاهد |
+| `hk-063` | العادل |
+| `hk-064` | القاضي |
+| `hk-065` | القوي |
+| `hk-066` | الكاتب |
+| `hk-067` | اللص الجائع |
+| `hk-068` | اللص المبتدئ |
+| `hk-070` | المترجم الشاب |
+| `hk-071` | المتسلق |
+| `hk-072` | المحتسب |
+| `hk-073` | المقتفي |
+| `hk-076` | حمار بخرج الحمل |
+| `hk-077` | صاحب الشرطة |
+| `hk-078` | قط الأزقة |
+| `hk-080` | امرأة في السوق |
+| `hk-081` | المؤذّن |
+| `hk-082` | الورّاق |
+| `arab-warrior` | محارب عربي |
+| `arab-boxer` | ملاكم عربي |
+| `wrestling-referee` | حكم المصارعة |
+| `wheelchair` | كرسي متحرك |
+| `robot-rider` | روبوت على مركبة طائرة |
+| `wrestling-ring` | حلبة المصارعة |
+| `european-boxer` | ملاكم أوروبي |
+| `qatari-young-man` | شاب قطري |
+| `2011-land-rover-range-rover-evoque` | رنج روفر إيفوك 2011 |
+| `2022-toyota-land-cruiser-300-vx-r` | لاندكروزر 300 VXR |
+| `2024-toyota-land-cruiser-250-first-edition` | لاندكروزر 250 |
+| `ancient-warrior-1` | محارب قديم ٢ |
+| `ancient-warrior` | محارب قديم |
+| `baseball-player` | لاعب بيسبول |
+| `basic-shooter-pack` | جندي بحزمة أسلحة |
+| `basketball-player-c1-1` | لاعب سلة ٢ |
+| `basketball-player-c1` | لاعب سلة |
+| `bicycle` | دراجة جبلية |
+| `black-horse` | حصان أسود |
+| `blue-car` | سيارة زرقاء |
+| `bmw-m3-gtr-e46-street-acschnitzer-blackedition` | بي إم دبليو M3 |
+| `boxer-character-1` | ملاكم ٢ |
+| `boxer-character-2` | ملاكم ٣ |
+| `boxer-character-c1` | ملاكم |
+| `boy-racer` | متسابق صغير |
+| `boy` | ولد بثوب |
+| `brown-and-white-cow` | بقرة |
+| `camel-1` | جمل ٢ |
+| `camel-2` | جمل بارك |
+| `camel` | جمل |
+| `car` | لاندكروزر أبيض |
+| `classic-car` | سيارة كلاسيكية |
+| `classic-steel-pistol` | مسدس |
+| `cute-robot` | روبوت لطيف |
+| `cybernetic-warrior` | محارب آلي |
+| `cyborg-zombie` | سايبورغ |
+| `dungeon-room` | قبو حجري |
+| `dystopian-office-chair` | كرسي مكتب معدني |
+| `f1-race-car` | سيارة فورمولا حمراء |
+| `fairheaven-lt-80-cop-cruiser-low-poly-model` | سيارة شرطة |
+| `fantasy-goblin` | عفريت خيالي |
+| `fantasy-knight-c1-c1` | فارس خيالي |
+| `fantasy-player` | محارب خيالي |
+| `fighting-character` | مقاتل |
+| `football-goalkeeper` | حارس مرمى |
+| `football-player-1` | لاعب كرة ٢ |
+| `football-player-c1` | لاعب كرة ٣ |
+| `football-player` | لاعب كرة |
+| `ford-f150-raptor` | فورد رابتر F150 |
+| `ford-pickup-truck` | فورد بيك أب |
+| `free-cyberpunk-hovercar` | سيارة طائرة |
+| `friendly-3d-robot-model-c1` | روبوت ودود |
+| `futuristic-humanoid` | آلي بشري |
+| `futuristic-soldier-c1` | جندي المستقبل |
+| `galloping-horse` | حصان راكض |
+| `goat-1` | ماعز ٢ |
+| `goat-c1` | ماعز جبلي |
+| `goat` | تيس |
+| `gold-formula-racer` | فورمولا ذهبية |
+| `gungnir` | رمح |
+| `heavy-armor-suit` | درع ثقيل |
+| `hen-scelet-with-rwo-heads` | دجاجة برأسين |
+| `hen` | دجاجة |
+| `hiking-outfit` | رحّال |
+| `historical-soldier` | جندي تاريخي |
+| `hornet-wasp` | دبور |
+| `horse-1` | حصان ٢ |
+| `horse-c1` | حصان ٣ |
+| `horse-drawn-carriage` | عربة يجرها حصان |
+| `horse-with-saddle` | حصان بسرج |
+| `horse` | حصان يرعى |
+| `humanoid-character-c1` | شخصية بسيطة |
+| `knight-on-horse` | فارس على حصان |
+| `kv-2-heavy-tank-1940` | دبابة ثقيلة قديمة |
+| `lamborghini-centenario-roadster-sdc-1` | لامبورغيني |
+| `land-cruzer` | لاندكروزر ٣ |
+| `land-rover-range-rover-sport-2023` | رنج روفر سبورت 2023 |
+| `leather-office-chair` | كرسي مكتب جلد |
+| `lion` | أسد |
+| `male-football-player-1` | لاعب كرة ٤ |
+| `male-football-player` | لاعب كرة ٥ |
+| `man-character-2` | رجل ٢ |
+| `man-character` | رجل كرتوني |
+| `man-in-coat` | رجل بمعطف |
+| `man-in-jacket` | رجل بسترة |
+| `man-in-thobe` | رجل بثوب |
+| `man-in-white-robe` | رجل مُحْرِم |
+| `man-with-jacket` | رجل بجاكيت |
+| `mech-robot` | روبوت ميكانيكي |
+| `mecha-combat-robot` | روبوت قتالي |
+| `mecha-robot` | روبوت عملاق |
+| `mecha` | ميكا |
+| `medieval-armor` | درع فارس |
+| `medieval-hooded-figure` | رجل بقلنسوة |
+| `medieval-knight-1` | فارس ٢ |
+| `medieval-knight-2` | فارس ٣ |
+| `medieval-knight` | فارس |
+| `medieval-warrior` | محارب |
+| `metal-road-billboard-single-sided` | لوحة إعلانية |
+| `military-jumpsuit` | بزة عسكرية |
+| `military-officer` | ضابط |
+| `modelo-3d-de-tiranosaurio-rex` | ديناصور تي ركس |
+| `mother` | أم |
+| `motorcycle-racer-1` | سائق دراجة ٢ |
+| `motorcycle-racer` | سائق دراجة نارية |
+| `motorcycle` | دراجة نارية كلاسيكية |
+| `mtlb-1` | مدرعة MTLB |
+| `muscle-car` | سيارة رياضية قديمة |
+| `muslim-man-c1` | رجل مسلم ٢ |
+| `muslim-man` | رجل مسلم |
+| `old-soviet-bus-stop` | موقف حافلات |
+| `oldman` | رجل مسن بغترة |
+| `ornate-fantasy-sword` | سيف مزخرف |
+| `pigeon-c1` | حمامة |
+| `pinto-horse` | حصان مرقّط |
+| `player-char-male-fbx` | لاعب |
+| `purple-robot` | روبوت بنفسجي |
+| `realistic-light-infantry-mortar` | مدفع هاون |
+| `realistic-male-football-player` | لاعب كرة واقعي |
+| `realistic-marksman-rifle` | بندقية قنص |
+| `red-sport-motorcycle` | دراجة نارية حمراء |
+| `red-sports-car` | سيارة رياضية حمراء |
+| `referee-character-1` | حكم ٢ |
+| `referee-character` | حكم |
+| `robotic-crab` | سلطعون آلي |
+| `roman-legionary` | جندي روماني |
+| `rooster-c1` | ديك |
+| `rugged-truck` | شاحنة وعرة |
+| `russian-man` | رجل بمعطف شتوي |
+| `rustic-cottage` | كوخ ريفي |
+| `shark-aircraft` | طائرة القرش |
+| `sheep` | خروف ذهبي |
+| `sky-land` | جزيرة طائرة |
+| `soccer-player-1` | لاعب ٢ |
+| `soccer-player-10` | لاعب ١١ |
+| `soccer-player-2` | لاعب ٣ |
+| `soccer-player-3` | لاعب ٤ |
+| `soccer-player-4` | لاعب ٥ |
+| `soccer-player-5` | لاعب ٦ |
+| `soccer-player-6` | لاعب ٧ |
+| `soccer-player-7` | لاعب ٨ |
+| `soccer-player-8` | لاعب ٩ |
+| `soccer-player-9` | لاعب ١٠ |
+| `soccer-player-c1` | لاعب ١٢ |
+| `soccer-player` | لاعب ١ |
+| `soccer-referee` | حكم كرة |
+| `soldier-character` | جندي ٢ |
+| `sport-motorcycle` | دراجة رياضية |
+| `sports-car` | سيارة رياضية |
+| `spy-hypersport-1` | درَّاجة نارية |
+| `steampunk-mech` | آلة بخارية |
+| `kaaba` | الكعبة المشرفة |
+| `stone-hut` | كوخ حجري |
+| `stylized-character` | شخصية مبسطة |
+| `tactical-civilian` | مدني بعتاد |
+| `tactical-soldier` | جندي تكتيكي |
+| `tank-warning-sign` | لافتة دبابات |
+| `thatch-tent` | خيمة قش |
+| `tow-truck` | شاحنة سحب |
+| `toy-car` | سيارة رالي صغيرة |
+| `traffic-cone` | مخروط مرور |
+| `undead-warrior` | محارب هيكلي |
+| `vintage-robot` | روبوت قديم |
+| `vintage-tractor` | جرار زراعي |
+| `volleyball-player` | لاعب طائرة |
+| `walkers-land` | أرض خيالية |
+| `warning-sign` | لافتة تحذير |
+| `warrior-on-horse` | محارب على حصان |
+| `weathered-rocket` | صاروخ |
+| `woman-in-abaya` | امرأة بعباءة |
+| `woman-in-robes` | امرأة بجلباب |
+| `wooden-bicycle` | دراجة خشبية |
+| `worker` | عامل |
+| `hk-079` | تاجر القماش |
+| `hk-083` | رجل من السوق |
+| `hk-084` | مساعد العصابة القوي |
+| `hk-085` | كاتب المجلس |
+| `hk-086` | لص من العصابة |
+| `military-soldier` | جندي |
 
 ## مصادر المجسمات المأخوذة من مصممين آخرين
 
@@ -148,13 +356,13 @@
 | `bmw-z4` | [2011 BMW Z4 sDrive35is](https://sketchfab.com/3d-models/2011-bmw-z4-sdrive35is-3113f72643e84c75bbe07c14a507a957)، تصميم OUTPISTON، رخصة [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | `bugatti-tourbillon` | [2026 Bugatti Tourbillon](https://sketchfab.com/3d-models/2026-bugatti-tourbillon-4f63f5a74611477989cefd9861b9784a)، تصميم Ddiaz Design، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `camaro-zl1` | [Chevrolet Camaro ZL1](https://sketchfab.com/3d-models/chevrolet-camaro-zl1-4b58ae26e90f4d3fad00a40a93dcbbea)، تصميم Outlaw Games™، رخصة [CC-BY-NC-4.0](http://creativecommons.org/licenses/by-nc/4.0/) |
-| `auburn-speedster-1935` | [Auburn 851 Speedster 1935 - www.vecarz.com](https://sketchfab.com/3d-models/auburn-851-speedster-1935-wwwvecarzcom-875cf28c84f64a8f8ac306b548bde8c3)، تصميم vecarz، رخصة [CC-BY-NC-4.0](http://creativecommons.org/licenses/by-nc/4.0/) |
+| `auburn-speedster-1935` | [Auburn 851 Speedster 1935 | www.vecarz.com](https://sketchfab.com/3d-models/auburn-851-speedster-1935-wwwvecarzcom-875cf28c84f64a8f8ac306b548bde8c3)، تصميم vecarz، رخصة [CC-BY-NC-4.0](http://creativecommons.org/licenses/by-nc/4.0/) |
 | `ak-47` | [AK-47](https://sketchfab.com/3d-models/ak-47-384565b1779c450b90397232163e4e6d)، تصميم lokeig، رخصة [CC-BY-NC-4.0](http://creativecommons.org/licenses/by-nc/4.0/) |
 | `m4` | [M4 (Free)](https://sketchfab.com/3d-models/m4-free-1f70ed40d0894206b797b9956b88a3c3)، تصميم Skabl، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `desert-eagle` | [Desert Eagle](https://sketchfab.com/3d-models/desert-eagle-7be7a6cea4264df79e64b2ff1bc4c34f)، تصميم Hideo_Godzila، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `pistol-kimber-1911` | [Kimber 1911](https://sketchfab.com/3d-models/kimber-1911-12b70050f764456fb4db69a37a96c505)، تصميم m.daneshyab، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `hand-grenade` | [Hand Grenade](https://sketchfab.com/3d-models/hand-grenade-ce85bc811ca244009aeb1dd8eaf3d2e0)، تصميم bradacvojtech، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
-| `abandoned-building` | [Abandoned - Building - Shop - Old - House](https://sketchfab.com/3d-models/abandoned-building-shop-old-house-0ed14367314946b298d9a58db66da040)، تصميم Erroratten، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `abandoned-building` | [Abandoned | Building | Shop | Old | House](https://sketchfab.com/3d-models/abandoned-building-shop-old-house-0ed14367314946b298d9a58db66da040)، تصميم Erroratten، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `long-concrete-fence` | [Long dirty reinforced concrete fence - copy](https://sketchfab.com/3d-models/long-dirty-reinforced-concrete-fence-copy-b4c4862bd1aa4618ac6ef600a21adedf)، تصميم Оrрндп ЯТG، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `concrete-fence` | [Concrete fence](https://sketchfab.com/3d-models/concrete-fence-1ca049b5951542f094ef409f74534ae3)، تصميم BlackMike، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `dirty-concrete-wall` | [Dirty leaking concrete wall](https://sketchfab.com/3d-models/dirty-leaking-concrete-wall-893893fc88104dd8a3bd66333411acd2)، تصميم Оrрндп ЯТG، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
@@ -223,7 +431,22 @@
 | `br-16` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `br-17` | [Barrier & Traffic Cone Pack](https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a)، تصميم Sabri Ayeş، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `traffic-cone-real` | [Traffic cone (Game ready)](https://sketchfab.com/3d-models/traffic-cone-game-ready-8cdac192abd044988c314eeb6377a3a0)، تصميم PT34، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
-| `ramp-industrial` | [Industrial Stunt Ramp - Racing & Drift Game Prop](https://sketchfab.com/3d-models/industrial-stunt-ramp-racing-drift-game-prop-4345a27c1dd2478a97aea5ce6ff56e57)، تصميم PropShop™، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `ramp-industrial` | [Industrial Stunt Ramp | Racing & Drift Game Prop](https://sketchfab.com/3d-models/industrial-stunt-ramp-racing-drift-game-prop-4345a27c1dd2478a97aea5ce6ff56e57)، تصميم PropShop™، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `ramp-spiral` | [Ramp (Lowpoly)](https://sketchfab.com/3d-models/ramp-lowpoly-6dc87ef400cd4f76b384f5572b1ab0e8)، تصميم Vertex، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `ramp-wavy` | [Stunt Ramp](https://sketchfab.com/3d-models/stunt-ramp-21754a44e4a74b53b3ab96a8ed737948)، تصميم PropShop، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `w-heavy-rifle` | [𐩑Heavy𐩑⊹𐩑Rifle𐩑.🅇.⛒.🅇.𐩑Alpha𐩑⧝𐩑Ⅳ᛫𐩑](https://sketchfab.com/3d-models/heavyriflexxalphaiv-de80ac188014445b80ea90c8d4927755)، تصميم -X-ScornGames، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `2011-land-rover-range-rover-evoque` | [2011 Land Rover Range Rover Evoque](https://sketchfab.com/3d-models/2011-land-rover-range-rover-evoque-3454824aab8545578f6a155d64dea273)، تصميم Ddiaz Design، رخصة [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| `2022-toyota-land-cruiser-300-vx-r` | [2022 Toyota Land Cruiser 300 VX.R](https://sketchfab.com/3d-models/2022-toyota-land-cruiser-300-vxr-3dfcd7904cdb4e52afa3ce59fa59e1a5)، تصميم Ddiaz Design، رخصة [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| `2024-toyota-land-cruiser-250-first-edition` | [2024 Toyota Land Cruiser 250 First Edition](https://sketchfab.com/3d-models/2024-toyota-land-cruiser-250-first-edition-26458d2f6450404d84dd70d42cd41ac4)، تصميم Ddiaz Design، رخصة [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| `bmw-m3-gtr-e46-street-acschnitzer-blackedition` | [BMW M3 GTR E46 Street ACschnitzer BlackEdition](https://sketchfab.com/3d-models/bmw-m3-gtr-e46-street-acschnitzer-blackedition-7f060f9d44b74c34a5184399a6cfc6d7)، تصميم ᗩᒪE᙭. Kᗩ.🚗، رخصة [CC-BY-NC-4.0](http://creativecommons.org/licenses/by-nc/4.0/) |
+| `fairheaven-lt-80-cop-cruiser-low-poly-model` | [Fairheaven LT '80 Cop Cruiser - Low poly model](https://sketchfab.com/3d-models/fairheaven-lt-80-cop-cruiser-low-poly-model-61766c1e6e1e4b2b803c174f33433a74)، تصميم Daniel Zhabotinsky، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `ford-f150-raptor` | [Ford F150 Raptor](https://sketchfab.com/3d-models/ford-f150-raptor-5bde9684bf6d40e0902ee8e482ad1063)، تصميم Outlaw Games™، رخصة [CC-BY-NC-4.0](http://creativecommons.org/licenses/by-nc/4.0/) |
+| `free-cyberpunk-hovercar` | [(FREE) Cyberpunk Hovercar](https://sketchfab.com/3d-models/free-cyberpunk-hovercar-3205b1075bb44ffc826bce0c2a04d74c)، تصميم Karol Miklas، رخصة [CC-BY-SA-4.0](http://creativecommons.org/licenses/by-sa/4.0/) |
+| `kv-2-heavy-tank-1940` | [KV-2 heavy tank 1940](https://sketchfab.com/3d-models/kv-2-heavy-tank-1940-ba8b84d78c0a42038cf2eaa4210ef296)، تصميم Comrade1280، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `lamborghini-centenario-roadster-sdc-1` | [Lamborghini Centenario Roadster SDC](https://sketchfab.com/3d-models/lamborghini-centenario-roadster-sdc-938d3e3642cf4ea895c62c2a4bf6fc08)، تصميم SDC PERFORMANCE™️، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `land-rover-range-rover-sport-2023` | [Land Rover Range Rover Sport - 2023](https://sketchfab.com/3d-models/land-rover-range-rover-sport-2023-640826210d2a4be9ae6e638fec1e84fa)، تصميم Unn Interativa، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `metal-road-billboard-single-sided` | [Metal road billboard single sided](https://sketchfab.com/3d-models/metal-road-billboard-single-sided-6534d76c592d4a0da374d3861e2d506a)، تصميم Frice، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `mtlb-1` | [MTLB](https://sketchfab.com/3d-models/mtlb-369d8a7eb1ed4daeaa52843ba7563beb)، تصميم Tim Samedov، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `old-soviet-bus-stop` | [Old Soviet Bus Stop](https://sketchfab.com/3d-models/old-soviet-bus-stop-fe4d132434c24e1c8447a6d1190e8c6d)، تصميم GameDev Nick، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `sky-land` | [Sky Land](https://sketchfab.com/3d-models/sky-land-5e09168d0f394f3d9e153f2e99daa011)، تصميم Pablo D. Becerril، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `spy-hypersport-1` | [SPY-HYPERSPORT](https://sketchfab.com/3d-models/spy-hypersport-158b48d550144451a59731720f63650a)، تصميم Amvall، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |

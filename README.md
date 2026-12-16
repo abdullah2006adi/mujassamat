@@ -338,6 +338,7 @@
 | `hk-085` | كاتب المجلس |
 | `hk-086` | لص من العصابة |
 | `military-soldier` | جندي |
+| `m134-minigun` | رشاش دوّار محمول |
 
 ## مصادر المجسمات المأخوذة من مصممين آخرين
 
@@ -450,3 +451,4 @@
 | `old-soviet-bus-stop` | [Old Soviet Bus Stop](https://sketchfab.com/3d-models/old-soviet-bus-stop-fe4d132434c24e1c8447a6d1190e8c6d)، تصميم GameDev Nick، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `sky-land` | [Sky Land](https://sketchfab.com/3d-models/sky-land-5e09168d0f394f3d9e153f2e99daa011)، تصميم Pablo D. Becerril، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
 | `spy-hypersport-1` | [SPY-HYPERSPORT](https://sketchfab.com/3d-models/spy-hypersport-158b48d550144451a59731720f63650a)، تصميم Amvall، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |
+| `m134-minigun` | [M134 handheld (Minigun)](https://sketchfab.com/3d-models/m134-handheld-minigun-8f008c3e18934707a834cde8c72364f5)، تصميم Alexander_Borisevich، رخصة [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/) |

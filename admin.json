@@ -6,7 +6,9 @@
   "hilux-white"
  ],
  "cats": [],
- "moves": {},
+ "moves": {
+  "boy-red-hoodie": "m"
+ },
  "names": {
   "hilux-double-cab": "هايلكس غمارتان متواضع",
   "hilux-single-cab": "هايلكس غمارة واحدة متواضع",

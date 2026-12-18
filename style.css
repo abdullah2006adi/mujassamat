@@ -159,3 +159,29 @@ dialog{background:var(--tile)}
 .tree .fold i,.tree .clip i{display:block;font-style:normal;font-size:.75rem;color:var(--mut);font-weight:400}
 .tree li.none{padding:14px;color:var(--mut)}
 @media(max-width:600px){.hb-in{flex-wrap:wrap;gap:0 12px;padding-block:8px}#q{width:100%;order:-1}#crumbs{min-height:44px}}
+
+/* شريط علوي رفيع */
+header{padding-block:10px!important;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header .brand{margin:0!important;gap:10px!important}
+.brand img{width:40px!important;height:40px!important;border-radius:10px!important;box-shadow:none!important}
+.brand h1{font-size:1.6rem!important;line-height:1.2!important}
+header p{display:none}
+#ownbar{margin:0!important}
+.hallbar{margin-bottom:18px!important}
+#crumbs{min-height:48px}
+header .brand{order:-1}
+
+/* شريط واحد رفيع ثابت */
+header{position:sticky;top:0;z-index:6;max-width:none!important;margin:0!important;padding:8px clamp(16px,3vw,40px)!important;flex-wrap:nowrap;gap:18px;
+  background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .brand{order:0;flex:none}
+header #crumbs{order:1;flex:1;min-width:0;min-height:40px;padding:0;margin:0;max-width:none;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+header #crumbs::-webkit-scrollbar{display:none}
+header #crumbs b{font-size:1.1rem}
+header #q{order:2;flex:none}
+header #ownbar{order:3;flex:none}
+.brand h1{font-size:1.45rem!important}
+.brand img{width:36px!important;height:36px!important}
+.hallbar{display:none}
+#grid{padding-top:20px}
+@media(max-width:700px){header{flex-wrap:wrap;gap:6px 12px}header #q{order:4;flex:1 1 100%;width:auto}header #crumbs{order:5;flex:1 1 100%;min-height:30px}}

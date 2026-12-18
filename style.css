@@ -185,3 +185,12 @@ header #ownbar{order:3;flex:none}
 .hallbar{display:none}
 #grid{padding-top:20px}
 @media(max-width:700px){header{flex-wrap:wrap;gap:6px 12px}header #q{order:4;flex:1 1 100%;width:auto}header #crumbs{order:5;flex:1 1 100%;min-height:30px}}
+
+/* امتداد كامل العرض */
+main{max-width:none!important;margin:0!important;padding-inline:clamp(10px,1.5vw,24px)!important}
+#grid{padding-top:14px!important;padding-bottom:12px!important;gap:16px 14px!important}
+#grid:has(.sec){grid-template-columns:repeat(auto-fill,minmax(min(230px,46vw),1fr))!important}
+header{padding-inline:clamp(10px,1.5vw,24px)!important}
+footer{padding:6px 0 10px!important}
+#addTab,#renTab{display:none!important}
+#grid:has(.sec){grid-template-columns:repeat(auto-fill,minmax(min(330px,46vw),1fr))!important}

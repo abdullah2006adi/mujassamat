@@ -343,3 +343,4 @@ footer button{color:var(--mut)!important}
   #stage #view{flex:1;min-height:0;height:auto}
   #stage #x{top:6px!important;width:40px;height:40px;min-height:0;padding:0}
 }
+#total{flex:none;align-self:center;background:var(--grad);color:#fff;font-weight:700;font-size:.82rem;line-height:1.7;padding:0 11px;border-radius:999px;white-space:nowrap;box-shadow:0 1px 0 rgba(255,255,255,.3) inset,0 6px 14px -6px rgba(91,76,240,.8);font-variant-numeric:tabular-nums}

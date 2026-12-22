@@ -371,3 +371,8 @@ footer button{color:var(--mut)!important}
 #rqdlg label input{position:static!important;opacity:1!important;inset:auto!important;width:100%!important;height:auto!important;cursor:text}
 #rqdlg[open],#rqv[open]{display:block}
 #rqdlg form{display:block}
+#back{order:1;flex:none;width:42px;height:42px;border-radius:14px;border:1px solid var(--glass-b);background:var(--btn);box-shadow:var(--btn-sh);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:transform .15s}
+#back[hidden]{display:none}
+#back:hover{transform:translateX(2px);color:var(--ac)}#back:active{transform:translateY(1px)}
+@media(max-width:700px){#back{order:5;width:36px;height:36px}}
+@media(max-width:700px){header #crumbs{flex:1 1 calc(100% - 52px)!important}}
